@@ -1,0 +1,3 @@
+{ "time": "2024-05-20T10:00:00Z", "level": "ERROR", "message": "There was an error processing the request", "method": "GET", "path": "/api/getcourses" }
+{ "time": "2024-05-21T10:00:00Z", "level": "INFO", "message": "All is good", "method": "GET", "path": "/api/getcourses" }
+{ "time": "2024-05-22T10:00:00Z", "level": "ERROR", "message": "There was an error processing the request", "method": "GET", "path": "/api/getcourses" }
